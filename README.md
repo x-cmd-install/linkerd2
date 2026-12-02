@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `edge-26.11.3` (2026-11-27)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-02
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 11,554 · **Forks**: 1,408 · **Open issues**: 4,090 · **Contributors**: 401
+- **Stars**: 11,558 · **Forks**: 1,409 · **Open issues**: 4,092 · **Contributors**: 402
 
 ## Totals (cumulative)
 
-- **Releases**: 455 · **Merged PRs**: 9361 · **Open PRs**: 74 · **Closed issues**: 3897 · **Open issues**: 193 · **Commits**: 9227
+- **Releases**: 455 · **Merged PRs**: 9364 · **Open PRs**: 77 · **Closed issues**: 3897 · **Open issues**: 195 · **Commits**: 9228
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 3 | 16 | 39 | 5 | 11 | 19 |
-| last60d | 2026-10-02 | 5 | 34 | 64 | 7 | 17 | 42 |
-| 90d | 2026-09-02 | 8 | 85 | 67 | 11 | 19 | 86 |
-| last180d | 2026-06-04 | 17 | 301 | 72 | 24 | 28 | 298 |
-| 360d | 2025-12-06 | 36 | 720 | 74 | 61 | 31 | 718 |
-| last720d | 2024-12-11 | 84 | 1766 | 74 | 144 | 36 | 1782 |
+| 30d | 2026-11-02 | 3 | 14 | 39 | 5 | 13 | 20 |
+| last60d | 2026-10-03 | 5 | 35 | 67 | 7 | 19 | 43 |
+| 90d | 2026-09-03 | 8 | 86 | 70 | 11 | 21 | 87 |
+| last180d | 2026-06-05 | 17 | 300 | 75 | 24 | 30 | 299 |
+| 360d | 2025-12-07 | 36 | 722 | 77 | 61 | 33 | 719 |
+| last720d | 2024-12-12 | 84 | 1758 | 77 | 143 | 38 | 1775 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for linkerd2 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:52:01Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:16:28Z._
