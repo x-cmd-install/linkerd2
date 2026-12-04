@@ -14,14 +14,14 @@ x install linkerd2
 
 ## Code insight
 
-Total: **239,091** lines of code across **1090** files in the top 5 languages.
+Total: **239,139** lines of code across **1091** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 99,388 | 11,505 | 13,643 | 583 |
+| Go | 99,431 | 11,514 | 13,649 | 584 |
 | Yaml | 42,746 | 1,182 | 1,525 | 244 |
 | Json | 42,092 | 0 | 3 | 43 |
-| Rust | 39,635 | 2,024 | 4,039 | 150 |
+| Rust | 39,640 | 2,024 | 4,040 | 150 |
 | Jsx | 10,425 | 193 | 1,276 | 70 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `edge-26.11.3` (2026-11-27)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 11,558 · **Forks**: 1,409 · **Open issues**: 4,092 · **Contributors**: 402
+- **Stars**: 11,559 · **Forks**: 1,409 · **Open issues**: 4,092 · **Contributors**: 402
 
 ## Totals (cumulative)
 
-- **Releases**: 455 · **Merged PRs**: 9364 · **Open PRs**: 77 · **Closed issues**: 3897 · **Open issues**: 195 · **Commits**: 9228
+- **Releases**: 455 · **Merged PRs**: 9367 · **Open PRs**: 80 · **Closed issues**: 3897 · **Open issues**: 195 · **Commits**: 9231
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 3 | 14 | 39 | 5 | 13 | 20 |
-| last60d | 2026-10-03 | 5 | 35 | 67 | 7 | 19 | 43 |
-| 90d | 2026-09-03 | 8 | 86 | 70 | 11 | 21 | 87 |
-| last180d | 2026-06-05 | 17 | 300 | 75 | 24 | 30 | 299 |
-| 360d | 2025-12-07 | 36 | 722 | 77 | 61 | 33 | 719 |
-| last720d | 2024-12-12 | 84 | 1758 | 77 | 143 | 38 | 1775 |
+| 30d | 2026-11-04 | 2 | 15 | 41 | 3 | 12 | 23 |
+| last60d | 2026-10-05 | 5 | 38 | 66 | 7 | 19 | 46 |
+| 90d | 2026-09-05 | 7 | 88 | 73 | 11 | 21 | 90 |
+| last180d | 2026-06-07 | 16 | 298 | 78 | 24 | 30 | 302 |
+| 360d | 2025-12-09 | 36 | 720 | 80 | 61 | 33 | 722 |
+| last720d | 2024-12-14 | 84 | 1759 | 80 | 142 | 38 | 1761 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for linkerd2 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:16:28Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:32:21Z._
