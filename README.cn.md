@@ -42,38 +42,38 @@ x install linkerd2
 
 ## 发布
 
-- **最新版本**: `edge-26.11.3` (2026-11-27)
-- **最近提交**: 2026-12-03
+- **最新版本**: `edge-26.12.1` (2026-12-04)
+- **最近提交**: 2026-12-04
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 11,559 · **Fork**: 1,409 · **开放 issue**: 4,092 · **贡献者**: 402
+- **Star**: 11,562 · **Fork**: 1,409 · **开放 issue**: 4,092 · **贡献者**: 402
 
 ## 累计统计
 
-- **发布数**: 455 · **已合并 PR**: 9367 · **开放 PR**: 80 · **已关闭 issue**: 3897 · **开放 issue**: 195 · **提交数**: 9231
+- **发布数**: 456 · **已合并 PR**: 9369 · **开放 PR**: 78 · **已关闭 issue**: 3897 · **开放 issue**: 195 · **提交数**: 9233
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 2 | 15 | 41 | 3 | 12 | 23 |
-| last60d | 2026-10-05 | 5 | 38 | 66 | 7 | 19 | 46 |
-| 90d | 2026-09-05 | 7 | 88 | 73 | 11 | 21 | 90 |
-| last180d | 2026-06-07 | 16 | 298 | 78 | 24 | 30 | 302 |
-| 360d | 2025-12-09 | 36 | 720 | 80 | 61 | 33 | 722 |
-| last720d | 2024-12-14 | 84 | 1759 | 80 | 142 | 38 | 1761 |
+| 30d | 2026-11-05 | 3 | 16 | 37 | 3 | 12 | 25 |
+| last60d | 2026-10-06 | 5 | 40 | 64 | 7 | 19 | 48 |
+| 90d | 2026-09-06 | 8 | 85 | 71 | 10 | 21 | 92 |
+| last180d | 2026-06-08 | 17 | 298 | 76 | 24 | 30 | 304 |
+| 360d | 2025-12-10 | 37 | 719 | 78 | 60 | 33 | 724 |
+| last720d | 2024-12-15 | 85 | 1761 | 78 | 142 | 38 | 1763 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [linkerd2-cli-edge-26.11.3-darwin](https://github.com/linkerd/linkerd2/releases/download/edge-26.11.3/linkerd2-cli-edge-26.11.3-darwin) | 88.9 MiB | `native/darwin/x64` |
-| [linkerd2-cli-edge-26.11.3-darwin-arm64](https://github.com/linkerd/linkerd2/releases/download/edge-26.11.3/linkerd2-cli-edge-26.11.3-darwin-arm64) | 84.1 MiB | `native/darwin/arm64` |
-| [linkerd2-cli-edge-26.11.3-linux-amd64](https://github.com/linkerd/linkerd2/releases/download/edge-26.11.3/linkerd2-cli-edge-26.11.3-linux-amd64) | 87.0 MiB | `native/linux/x64` |
-| [linkerd2-cli-edge-26.11.3-linux-arm64](https://github.com/linkerd/linkerd2/releases/download/edge-26.11.3/linkerd2-cli-edge-26.11.3-linux-arm64) | 81.6 MiB | `native/linux/arm64` |
-| [linkerd2-cli-edge-26.11.3-windows.exe](https://github.com/linkerd/linkerd2/releases/download/edge-26.11.3/linkerd2-cli-edge-26.11.3-windows.exe) | 89.1 MiB | `native/win/x64` |
+| [linkerd2-cli-edge-26.12.1-darwin](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.1/linkerd2-cli-edge-26.12.1-darwin) | 88.9 MiB | `native/darwin/x64` |
+| [linkerd2-cli-edge-26.12.1-darwin-arm64](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.1/linkerd2-cli-edge-26.12.1-darwin-arm64) | 84.1 MiB | `native/darwin/arm64` |
+| [linkerd2-cli-edge-26.12.1-linux-amd64](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.1/linkerd2-cli-edge-26.12.1-linux-amd64) | 87.0 MiB | `native/linux/x64` |
+| [linkerd2-cli-edge-26.12.1-linux-arm64](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.1/linkerd2-cli-edge-26.12.1-linux-arm64) | 81.6 MiB | `native/linux/arm64` |
+| [linkerd2-cli-edge-26.12.1-windows.exe](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.1/linkerd2-cli-edge-26.12.1-windows.exe) | 89.1 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -84,4 +84,4 @@ linkerd2 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T03:32:22Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T08:30:13Z._
