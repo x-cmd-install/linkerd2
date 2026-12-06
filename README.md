@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 3 | 16 | 37 | 3 | 12 | 25 |
-| last60d | 2026-10-06 | 5 | 40 | 64 | 7 | 19 | 48 |
-| 90d | 2026-09-06 | 8 | 85 | 71 | 10 | 21 | 92 |
-| last180d | 2026-06-08 | 17 | 298 | 76 | 24 | 30 | 304 |
-| 360d | 2025-12-10 | 37 | 719 | 78 | 60 | 33 | 724 |
-| last720d | 2024-12-15 | 85 | 1761 | 78 | 142 | 38 | 1763 |
+| 30d | 2026-11-06 | 3 | 14 | 35 | 3 | 11 | 0 |
+| last60d | 2026-10-07 | 5 | 39 | 64 | 7 | 19 | 0 |
+| 90d | 2026-09-07 | 8 | 75 | 71 | 10 | 21 | 0 |
+| last180d | 2026-06-09 | 17 | 295 | 76 | 24 | 30 | 0 |
+| 360d | 2025-12-11 | 36 | 718 | 78 | 60 | 33 | 0 |
+| last720d | 2024-12-16 | 85 | 1757 | 78 | 142 | 38 | 1763 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for linkerd2 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:30:13Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:13:32Z._
