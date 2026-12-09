@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `edge-26.12.1` (2026-12-04)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-08
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 11,564 · **Forks**: 1,413 · **Open issues**: 4,093 · **Contributors**: 402
+- **Stars**: 11,565 · **Forks**: 1,414 · **Open issues**: 4,093 · **Contributors**: 402
 
 ## Totals (cumulative)
 
-- **Releases**: 456 · **Merged PRs**: 9376 · **Open PRs**: 74 · **Closed issues**: 3897 · **Open issues**: 196 · **Commits**: 9240
+- **Releases**: 456 · **Merged PRs**: 9381 · **Open PRs**: 69 · **Closed issues**: 3897 · **Open issues**: 196 · **Commits**: 9245
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 3 | 15 | 36 | 3 | 12 | 29 |
-| last60d | 2026-10-09 | 5 | 43 | 58 | 7 | 19 | 53 |
-| 90d | 2026-09-09 | 8 | 82 | 66 | 9 | 22 | 85 |
-| last180d | 2026-06-11 | 17 | 297 | 72 | 24 | 30 | 299 |
-| 360d | 2025-12-13 | 36 | 724 | 74 | 59 | 34 | 716 |
-| last720d | 2024-12-18 | 85 | 1751 | 74 | 142 | 39 | 1765 |
+| 30d | 2026-11-09 | 3 | 20 | 32 | 3 | 12 | 0 |
+| last60d | 2026-10-10 | 5 | 48 | 54 | 7 | 19 | 0 |
+| 90d | 2026-09-10 | 8 | 87 | 61 | 9 | 22 | 0 |
+| last180d | 2026-06-12 | 17 | 298 | 67 | 24 | 30 | 0 |
+| 360d | 2025-12-14 | 36 | 728 | 69 | 59 | 34 | 0 |
+| last720d | 2024-12-19 | 85 | 1752 | 69 | 140 | 39 | 1770 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for linkerd2 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:45:12Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:32:05Z._
