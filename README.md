@@ -14,7 +14,7 @@ x install linkerd2
 
 ## Code insight
 
-Total: **239,141** lines of code across **1091** files in the top 5 languages.
+Total: **239,142** lines of code across **1091** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -42,38 +42,38 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `edge-26.12.1` (2026-12-04)
-- **Last commit**: 2026-12-10
+- **Latest**: `edge-26.12.3` (2026-12-11)
+- **Last commit**: 2026-12-11
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 11,560 · **Forks**: 1,411 · **Open issues**: 4,094 · **Contributors**: 402
+- **Stars**: 11,563 · **Forks**: 1,411 · **Open issues**: 4,094 · **Contributors**: 402
 
 ## Totals (cumulative)
 
-- **Releases**: 456 · **Merged PRs**: 9401 · **Open PRs**: 56 · **Closed issues**: 3899 · **Open issues**: 195 · **Commits**: 9265
+- **Releases**: 458 · **Merged PRs**: 9404 · **Open PRs**: 54 · **Closed issues**: 3899 · **Open issues**: 195 · **Commits**: 9268
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 3 | 30 | 30 | 2 | 13 | 54 |
-| last60d | 2026-10-12 | 5 | 58 | 45 | 7 | 18 | 78 |
-| 90d | 2026-09-12 | 8 | 106 | 48 | 9 | 23 | 110 |
-| last180d | 2026-06-14 | 17 | 315 | 54 | 26 | 29 | 324 |
-| 360d | 2025-12-16 | 36 | 742 | 56 | 61 | 33 | 741 |
-| last720d | 2024-12-21 | 85 | 1770 | 56 | 142 | 38 | 1774 |
+| 30d | 2026-11-12 | 5 | 33 | 28 | 2 | 12 | 57 |
+| last60d | 2026-10-13 | 7 | 61 | 42 | 7 | 18 | 81 |
+| 90d | 2026-09-13 | 10 | 107 | 46 | 9 | 23 | 113 |
+| last180d | 2026-06-15 | 19 | 312 | 52 | 26 | 29 | 327 |
+| 360d | 2025-12-17 | 38 | 741 | 54 | 60 | 33 | 744 |
+| last720d | 2024-12-22 | 87 | 1769 | 54 | 142 | 38 | 1777 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [linkerd2-cli-edge-26.12.1-darwin](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.1/linkerd2-cli-edge-26.12.1-darwin) | 88.9 MiB | `native/darwin/x64` |
-| [linkerd2-cli-edge-26.12.1-darwin-arm64](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.1/linkerd2-cli-edge-26.12.1-darwin-arm64) | 84.1 MiB | `native/darwin/arm64` |
-| [linkerd2-cli-edge-26.12.1-linux-amd64](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.1/linkerd2-cli-edge-26.12.1-linux-amd64) | 87.0 MiB | `native/linux/x64` |
-| [linkerd2-cli-edge-26.12.1-linux-arm64](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.1/linkerd2-cli-edge-26.12.1-linux-arm64) | 81.6 MiB | `native/linux/arm64` |
-| [linkerd2-cli-edge-26.12.1-windows.exe](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.1/linkerd2-cli-edge-26.12.1-windows.exe) | 89.1 MiB | `native/win/x64` |
+| [linkerd2-cli-edge-26.12.3-darwin](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.3/linkerd2-cli-edge-26.12.3-darwin) | 88.9 MiB | `native/darwin/x64` |
+| [linkerd2-cli-edge-26.12.3-darwin-arm64](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.3/linkerd2-cli-edge-26.12.3-darwin-arm64) | 84.1 MiB | `native/darwin/arm64` |
+| [linkerd2-cli-edge-26.12.3-linux-amd64](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.3/linkerd2-cli-edge-26.12.3-linux-amd64) | 87.0 MiB | `native/linux/x64` |
+| [linkerd2-cli-edge-26.12.3-linux-arm64](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.3/linkerd2-cli-edge-26.12.3-linux-arm64) | 81.6 MiB | `native/linux/arm64` |
+| [linkerd2-cli-edge-26.12.3-windows.exe](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.3/linkerd2-cli-edge-26.12.3-windows.exe) | 89.1 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -84,4 +84,4 @@ Install metadata for linkerd2 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:23:50Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:15:39Z._
