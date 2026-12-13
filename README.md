@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,563 · **Forks**: 1,411 · **Open issues**: 4,094 · **Contributors**: 402
+- **Stars**: 11,562 · **Forks**: 1,412 · **Open issues**: 4,094 · **Contributors**: 402
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 5 | 33 | 28 | 2 | 12 | 57 |
-| last60d | 2026-10-13 | 7 | 61 | 42 | 7 | 18 | 81 |
-| 90d | 2026-09-13 | 10 | 107 | 46 | 9 | 23 | 113 |
-| last180d | 2026-06-15 | 19 | 312 | 52 | 26 | 29 | 327 |
-| 360d | 2025-12-17 | 38 | 741 | 54 | 60 | 33 | 744 |
-| last720d | 2024-12-22 | 87 | 1769 | 54 | 142 | 38 | 1777 |
+| 30d | 2026-11-13 | 5 | 31 | 27 | 2 | 12 | 51 |
+| last60d | 2026-10-14 | 7 | 60 | 42 | 7 | 18 | 76 |
+| 90d | 2026-09-14 | 10 | 97 | 46 | 9 | 23 | 108 |
+| last180d | 2026-06-16 | 19 | 311 | 52 | 26 | 29 | 318 |
+| 360d | 2025-12-18 | 38 | 737 | 54 | 60 | 33 | 738 |
+| last720d | 2024-12-23 | 87 | 1764 | 54 | 142 | 38 | 1777 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for linkerd2 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:15:39Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:37:18Z._
