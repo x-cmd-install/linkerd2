@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 458 · **Merged PRs**: 9404 · **Open PRs**: 60 · **Closed issues**: 3899 · **Open issues**: 197 · **Commits**: 9268
+- **Releases**: 458 · **Merged PRs**: 9404 · **Open PRs**: 62 · **Closed issues**: 3899 · **Open issues**: 197 · **Commits**: 9268
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 4 | 29 | 30 | 1 | 14 | 0 |
-| last60d | 2026-10-16 | 7 | 59 | 46 | 7 | 20 | 0 |
-| 90d | 2026-09-16 | 9 | 95 | 52 | 7 | 25 | 0 |
-| last180d | 2026-06-18 | 18 | 307 | 58 | 26 | 31 | 0 |
-| 360d | 2025-12-20 | 37 | 736 | 60 | 60 | 35 | 0 |
-| last720d | 2024-12-25 | 87 | 1762 | 60 | 142 | 40 | 1777 |
+| 30d | 2026-11-16 | 4 | 29 | 31 | 1 | 14 | 51 |
+| last60d | 2026-10-17 | 7 | 59 | 46 | 7 | 20 | 76 |
+| 90d | 2026-09-17 | 8 | 94 | 54 | 7 | 24 | 108 |
+| last180d | 2026-06-19 | 17 | 305 | 59 | 26 | 31 | 318 |
+| 360d | 2025-12-21 | 37 | 734 | 62 | 60 | 35 | 738 |
+| last720d | 2024-12-26 | 87 | 1762 | 62 | 142 | 40 | 1777 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for linkerd2 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:54:19Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:43:51Z._
