@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 88177314,
       "digest": "sha256:1f9caa264df08f676d54a53bed623ac4e51949381fa02ac4675ea25e5c607f01",
-      "download_count": 49,
+      "download_count": 53,
       "created_at": "2026-12-11T23:26:10Z",
       "updated_at": "2026-12-11T23:26:13Z",
       "browser_download_url": "https://github.com/linkerd/linkerd2/releases/download/edge-26.12.3/linkerd2-cli-edge-26.12.3-darwin-arm64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 91222178,
       "digest": "sha256:0a391e35f71e55a0138334c95465a90ee7aa9ae3afa694d86ca7819030d8f7e1",
-      "download_count": 1199,
+      "download_count": 1567,
       "created_at": "2026-12-11T23:26:10Z",
       "updated_at": "2026-12-11T23:26:14Z",
       "browser_download_url": "https://github.com/linkerd/linkerd2/releases/download/edge-26.12.3/linkerd2-cli-edge-26.12.3-linux-amd64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 85590178,
       "digest": "sha256:0510f9820cab8b2ecad33f7ff1863751a5cb86662c85982ce531ddb1f1d64eaa",
-      "download_count": 775,
+      "download_count": 893,
       "created_at": "2026-12-11T23:26:10Z",
       "updated_at": "2026-12-11T23:26:13Z",
       "browser_download_url": "https://github.com/linkerd/linkerd2/releases/download/edge-26.12.3/linkerd2-cli-edge-26.12.3-linux-arm64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 93463040,
       "digest": "sha256:40d38c1f95b429f8a664c85c0e688a859e3c271646231988f7e1d33917ce6a27",
-      "download_count": 39,
+      "download_count": 42,
       "created_at": "2026-12-11T23:26:10Z",
       "updated_at": "2026-12-11T23:26:14Z",
       "browser_download_url": "https://github.com/linkerd/linkerd2/releases/download/edge-26.12.3/linkerd2-cli-edge-26.12.3-windows.exe"
