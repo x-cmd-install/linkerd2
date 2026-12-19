@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `edge-26.12.4` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 11,567 · **Forks**: 1,415 · **Open issues**: 4,098 · **Contributors**: 402
+- **Stars**: 11,567 · **Forks**: 1,415 · **Open issues**: 4,097 · **Contributors**: 402
 
 ## Totals (cumulative)
 
-- **Releases**: 459 · **Merged PRs**: 9409 · **Open PRs**: 60 · **Closed issues**: 3899 · **Open issues**: 199 · **Commits**: 9273
+- **Releases**: 459 · **Merged PRs**: 9410 · **Open PRs**: 60 · **Closed issues**: 3901 · **Open issues**: 196 · **Commits**: 9274
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 5 | 34 | 27 | 1 | 15 | 56 |
-| last60d | 2026-10-19 | 8 | 62 | 45 | 6 | 21 | 81 |
-| 90d | 2026-09-19 | 9 | 95 | 52 | 7 | 26 | 113 |
-| last180d | 2026-06-21 | 18 | 309 | 57 | 26 | 33 | 323 |
-| 360d | 2025-12-23 | 38 | 735 | 60 | 60 | 37 | 743 |
-| last720d | 2024-12-28 | 88 | 1767 | 60 | 142 | 42 | 1782 |
+| 30d | 2026-11-19 | 5 | 35 | 21 | 2 | 10 | 57 |
+| last60d | 2026-10-20 | 8 | 60 | 43 | 6 | 18 | 82 |
+| 90d | 2026-09-20 | 9 | 93 | 52 | 8 | 24 | 114 |
+| last180d | 2026-06-22 | 18 | 303 | 57 | 28 | 30 | 324 |
+| 360d | 2025-12-24 | 38 | 734 | 60 | 62 | 34 | 744 |
+| last720d | 2024-12-29 | 88 | 1768 | 60 | 144 | 39 | 1783 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for linkerd2 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:07:48Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:40:29Z._
