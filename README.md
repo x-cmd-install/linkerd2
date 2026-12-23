@@ -14,7 +14,7 @@ x install linkerd2
 
 ## Code insight
 
-Total: **239,142** lines of code across **1091** files in the top 5 languages.
+Total: **239,140** lines of code across **1091** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `edge-26.12.4` (2026-12-17)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-22
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 11,579 · **Forks**: 1,426 · **Open issues**: 4,099 · **Contributors**: 402
+- **Stars**: 11,593 · **Forks**: 1,433 · **Open issues**: 4,101 · **Contributors**: 402
 
 ## Totals (cumulative)
 
-- **Releases**: 459 · **Merged PRs**: 9410 · **Open PRs**: 66 · **Closed issues**: 3901 · **Open issues**: 198 · **Commits**: 9274
+- **Releases**: 459 · **Merged PRs**: 9419 · **Open PRs**: 64 · **Closed issues**: 3901 · **Open issues**: 200 · **Commits**: 9283
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 5 | 34 | 25 | 2 | 10 | 50 |
-| last60d | 2026-10-23 | 8 | 60 | 47 | 6 | 19 | 81 |
-| 90d | 2026-09-23 | 9 | 91 | 58 | 8 | 26 | 113 |
-| last180d | 2026-06-25 | 18 | 296 | 63 | 27 | 32 | 308 |
-| 360d | 2025-12-27 | 38 | 733 | 66 | 62 | 36 | 738 |
-| last720d | 2025-01-01 | 88 | 1766 | 66 | 144 | 41 | 1783 |
+| 30d | 2026-11-23 | 5 | 35 | 26 | 1 | 11 | 59 |
+| last60d | 2026-10-24 | 8 | 68 | 46 | 6 | 21 | 90 |
+| 90d | 2026-09-24 | 9 | 100 | 56 | 8 | 28 | 122 |
+| last180d | 2026-06-26 | 18 | 304 | 61 | 27 | 34 | 317 |
+| 360d | 2025-12-28 | 38 | 742 | 64 | 62 | 38 | 747 |
+| last720d | 2025-01-02 | 88 | 1775 | 64 | 144 | 43 | 1792 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for linkerd2 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:02:24Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:48:09Z._
