@@ -42,38 +42,38 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `edge-26.12.4` (2026-12-17)
-- **Last commit**: 2026-12-22
+- **Latest**: `edge-26.12.5` (2026-12-23)
+- **Last commit**: 2026-12-23
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 11,593 · **Forks**: 1,433 · **Open issues**: 4,101 · **Contributors**: 402
+- **Stars**: 11,595 · **Forks**: 1,433 · **Open issues**: 4,102 · **Contributors**: 403
 
 ## Totals (cumulative)
 
-- **Releases**: 459 · **Merged PRs**: 9419 · **Open PRs**: 64 · **Closed issues**: 3901 · **Open issues**: 200 · **Commits**: 9283
+- **Releases**: 460 · **Merged PRs**: 9423 · **Open PRs**: 65 · **Closed issues**: 3901 · **Open issues**: 201 · **Commits**: 9287
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 5 | 35 | 26 | 1 | 11 | 59 |
-| last60d | 2026-10-24 | 8 | 68 | 46 | 6 | 21 | 90 |
-| 90d | 2026-09-24 | 9 | 100 | 56 | 8 | 28 | 122 |
-| last180d | 2026-06-26 | 18 | 304 | 61 | 27 | 34 | 317 |
-| 360d | 2025-12-28 | 38 | 742 | 64 | 62 | 38 | 747 |
-| last720d | 2025-01-02 | 88 | 1775 | 64 | 144 | 43 | 1792 |
+| 30d | 2026-11-24 | 6 | 38 | 28 | 1 | 12 | 63 |
+| last60d | 2026-10-25 | 9 | 72 | 47 | 6 | 22 | 94 |
+| 90d | 2026-09-25 | 10 | 103 | 57 | 8 | 29 | 126 |
+| last180d | 2026-06-27 | 19 | 308 | 62 | 27 | 35 | 321 |
+| 360d | 2025-12-29 | 39 | 746 | 65 | 62 | 39 | 751 |
+| last720d | 2025-01-03 | 89 | 1779 | 65 | 144 | 44 | 1796 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [linkerd2-cli-edge-26.12.4-darwin](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.4/linkerd2-cli-edge-26.12.4-darwin) | 88.9 MiB | `native/darwin/x64` |
-| [linkerd2-cli-edge-26.12.4-darwin-arm64](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.4/linkerd2-cli-edge-26.12.4-darwin-arm64) | 84.1 MiB | `native/darwin/arm64` |
-| [linkerd2-cli-edge-26.12.4-linux-amd64](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.4/linkerd2-cli-edge-26.12.4-linux-amd64) | 87.0 MiB | `native/linux/x64` |
-| [linkerd2-cli-edge-26.12.4-linux-arm64](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.4/linkerd2-cli-edge-26.12.4-linux-arm64) | 81.6 MiB | `native/linux/arm64` |
-| [linkerd2-cli-edge-26.12.4-windows.exe](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.4/linkerd2-cli-edge-26.12.4-windows.exe) | 89.1 MiB | `native/win/x64` |
+| [linkerd2-cli-edge-26.12.5-darwin](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.5/linkerd2-cli-edge-26.12.5-darwin) | 91.1 MiB | `native/darwin/x64` |
+| [linkerd2-cli-edge-26.12.5-darwin-arm64](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.5/linkerd2-cli-edge-26.12.5-darwin-arm64) | 86.2 MiB | `native/darwin/arm64` |
+| [linkerd2-cli-edge-26.12.5-linux-amd64](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.5/linkerd2-cli-edge-26.12.5-linux-amd64) | 89.2 MiB | `native/linux/x64` |
+| [linkerd2-cli-edge-26.12.5-linux-arm64](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.5/linkerd2-cli-edge-26.12.5-linux-arm64) | 83.6 MiB | `native/linux/arm64` |
+| [linkerd2-cli-edge-26.12.5-windows.exe](https://github.com/linkerd/linkerd2/releases/download/edge-26.12.5/linkerd2-cli-edge-26.12.5-windows.exe) | 91.3 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -84,4 +84,4 @@ Install metadata for linkerd2 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:48:09Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:02:01Z._
